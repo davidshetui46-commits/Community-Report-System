@@ -1,0 +1,7 @@
+<?php
+
+define("OPENAI_API_KEY", "sk-YOUR-KEY-HERE");
+
+define("OPENAI_MODEL", "gpt-4o-mini");
+
+?>
